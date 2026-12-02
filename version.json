@@ -1,8 +1,8 @@
 {
-  "version": "2.3.4",
-  "versionCode": 20304,
-  "releaseDate": "1405/09/07",
-  "changelog": "ط±ظپط¹ ط¨ط§ع¯ ط¨ط§ط² ظ†ط´ط¯ظ† ط¬ط²ط¦غŒط§طھ طھط³ع© (ط®ط·ط§غŒ isAssignee) ط¯ط± ظ†ط³ط®ظ‡â€Œظ‡ط§غŒ ط¬ط¯غŒط¯ + ط¨ظ‡ط¨ظˆط¯ ظ¾ط§غŒط¯ط§ط±غŒ",
+  "version": "2.4.0",
+  "versionCode": 20400,
+  "releaseDate": "1405/09/11",
+  "changelog": "فیلتر هوشمند پروژه‌ها با تب‌های بالای صفحه + اعلان‌های پس‌زمینه اندروید حتی با بسته بودن برنامه + اصلاح وضعیت اتصال + انتقال دکمه شناور و تنظیم موقعیت آن + انتقال نمایش آرشیو به نوار تب‌ها + تم جدید حرفه‌ای روشن و تخت",
   "apkUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/latest/download/MecaWorks.apk",
   "winUrl": "http://192.168.1.106:8000/MecaWorks-Setup.exe"
 }
