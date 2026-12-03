@@ -1,8 +1,8 @@
 {
-  "version": "2.5.1",
-  "versionCode": 20501,
+  "version": "2.5.2",
+  "versionCode": 20502,
   "releaseDate": "1405/09/12",
-  "changelog": "رفع مشکل نمایش نوار جستجو و فیلترها هنگام اسکرول در داشبورد و فضای شخصی (موبایل/ستون‌های داخلی) + بهبود پایداری داک شناور پایین صفحه و بروزرسانی نسخه 2.5.0",
+  "changelog": "بهبود رفتار نوار جستجو و فیلترها: در حالت عادی مخفی، با اسکرول کوچک به بالا ظاهر و با اسکرول به پایین دوباره مخفی می‌شود تا صفحه خلوت بماند",
   "apkUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/latest/download/MecaWorks.apk",
   "winUrl": "http://192.168.1.106:8000/MecaWorks-Setup.exe"
 }
