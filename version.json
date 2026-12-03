@@ -1,8 +1,8 @@
 {
-  "version": "2.5.4",
-  "versionCode": 20504,
+  "version": "2.5.5",
+  "versionCode": 20505,
   "releaseDate": "1405/09/12",
-  "changelog": "بهبود رفتار نوار جستجو و فیلترها: ظاهر شدن فقط با اسکرول عمدی به بالا، مخفی شدن سریع با اسکرول پایین، مخفی شدن خودکار بعد از چند ثانیه، و نرمتر شدن انیمیشن",
+  "changelog": "رفع همپوشانی نوار جستجو/فیلتر و پیام خوشآمدگویی با نوار بالای ویندوز در نسخه Electron + بزرگتر شدن پیام خوشآمدگویی",
   "apkUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/latest/download/MecaWorks.apk",
   "winUrl": "http://192.168.1.106:8000/MecaWorks-Setup.exe"
 }
