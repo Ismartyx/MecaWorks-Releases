@@ -1,8 +1,8 @@
 {
-  "version": "2.5.2",
-  "versionCode": 20502,
+  "version": "2.5.3",
+  "versionCode": 20503,
   "releaseDate": "1405/09/12",
-  "changelog": "بهبود رفتار نوار جستجو و فیلترها: در حالت عادی مخفی، با اسکرول کوچک به بالا ظاهر و با اسکرول به پایین دوباره مخفی می‌شود تا صفحه خلوت بماند",
+  "changelog": "رفع پرش/پرپر نوار جستجو و فیلترها هنگام نمایش و مخفی شدن (جلوگیری از حلقه بازخورد اسکرول) + حفظ رفتار مخفی/نمایش با اسکرول بالا و پایین",
   "apkUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/latest/download/MecaWorks.apk",
   "winUrl": "http://192.168.1.106:8000/MecaWorks-Setup.exe"
 }
