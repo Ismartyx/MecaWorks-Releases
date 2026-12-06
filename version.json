@@ -1,8 +1,8 @@
 {
-  "version": "2.5.5",
-  "versionCode": 20505,
-  "releaseDate": "1405/09/12",
-  "changelog": "رفع همپوشانی نوار جستجو/فیلتر و پیام خوشآمدگویی با نوار بالای ویندوز در نسخه Electron + بزرگتر شدن پیام خوشآمدگویی",
-  "apkUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/latest/download/MecaWorks.apk",
-  "winUrl": "http://192.168.1.106:8000/MecaWorks-Setup.exe"
+  "version": "2.5.8",
+  "versionCode": 20508,
+  "releaseDate": "1405/09/15",
+  "changelog": "بهبود تم مکا: رنگ معنایی دکمه‌ها، اکسنت نارنجی، وضعیت اتصال نکست‌کلود، آیکن زمان کار شخصی و بهبود اسکرول تب جستجو.",
+  "apkUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.8/MecaWorks.apk",
+  "winUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.8/MecaWorks-Setup.exe"
 }
