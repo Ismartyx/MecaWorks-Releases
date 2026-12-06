@@ -1,8 +1,8 @@
 {
-  "version": "2.5.10",
-  "versionCode": 20510,
-  "releaseDate": "1405/09/17",
-  "changelog": "آپدیت هوشمند شبکه محلی (سرور کارگاه) + دانلود مستقیم نسخه اندروید/ویندوز از صفحه ورود، نقطه‌های تعاملی تم مکا روی موبایل، جمع‌شدن نوار جستجو با کلیک و بازشدنش با اسکرول اضافه در بالای صفحه، دکمه برگرداندن برای حذف/آرشیو/تکمیل، رنگ‌بندی متمایز مهم/نزدیک موعد/گذشته از موعد، خوانایی صفحه درباره ما و اعلان‌های داخل برنامه، و اصلاح آیکن تنظیمات در تم مکا.",
-  "apkUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.10/MecaWorks.apk",
-  "winUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.10/MecaWorks-Setup.exe"
+  "version": "2.5.11",
+  "versionCode": 20511,
+  "releaseDate": "1405/09/18",
+  "changelog": "انتخاب فونت ساعت و تاریخ از تنظیمات، خاموش‌کردن افکت هاله نقطه‌های مکا برای روانی بیشتر روی موبایل، رفع کندی تایپ در یادداشت‌های شخصی، بازشدن انتخاب‌گر دسته‌بندی با نگه‌داشتن دکمه «شخصی»، چیدمان دسته‌ها بر اساس میزان استفاده (پرکاربردترین پایین‌تر) و حفظ آخرین دسته انتخاب‌شده.",
+  "apkUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.11/MecaWorks.apk",
+  "winUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.11/MecaWorks-Setup.exe"
 }
