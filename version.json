@@ -1,8 +1,8 @@
 {
-  "version": "2.5.9",
-  "versionCode": 20509,
-  "releaseDate": "1405/09/16",
-  "changelog": "اشتراک‌گذاری عکس از اندروید (نمایش MecaWorks در لیست Share)، بازگشت نوار جستجو با کلیک روی صفحه، و اصلاح دانلود خودکار آپدیت ویندوز.",
-  "apkUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.9/MecaWorks.apk",
-  "winUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.9/MecaWorks-Setup.exe"
+  "version": "2.5.10",
+  "versionCode": 20510,
+  "releaseDate": "1405/09/17",
+  "changelog": "آپدیت هوشمند شبکه محلی (سرور کارگاه) + دانلود مستقیم نسخه اندروید/ویندوز از صفحه ورود، نقطه‌های تعاملی تم مکا روی موبایل، جمع‌شدن نوار جستجو با کلیک و بازشدنش با اسکرول اضافه در بالای صفحه، دکمه برگرداندن برای حذف/آرشیو/تکمیل، رنگ‌بندی متمایز مهم/نزدیک موعد/گذشته از موعد، خوانایی صفحه درباره ما و اعلان‌های داخل برنامه، و اصلاح آیکن تنظیمات در تم مکا.",
+  "apkUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.10/MecaWorks.apk",
+  "winUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.10/MecaWorks-Setup.exe"
 }
