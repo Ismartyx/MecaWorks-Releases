@@ -1,8 +1,8 @@
 {
-  "version": "2.5.8",
-  "versionCode": 20508,
-  "releaseDate": "1405/09/15",
-  "changelog": "بهبود تم مکا: رنگ معنایی دکمه‌ها، اکسنت نارنجی، وضعیت اتصال نکست‌کلود، آیکن زمان کار شخصی و بهبود اسکرول تب جستجو.",
-  "apkUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.8/MecaWorks.apk",
-  "winUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.8/MecaWorks-Setup.exe"
+  "version": "2.5.9",
+  "versionCode": 20509,
+  "releaseDate": "1405/09/16",
+  "changelog": "اشتراک‌گذاری عکس از اندروید (نمایش MecaWorks در لیست Share)، بازگشت نوار جستجو با کلیک روی صفحه، و اصلاح دانلود خودکار آپدیت ویندوز.",
+  "apkUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.9/MecaWorks.apk",
+  "winUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.9/MecaWorks-Setup.exe"
 }
