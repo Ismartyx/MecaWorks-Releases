@@ -1,8 +1,8 @@
 {
-  "version": "2.5.11",
-  "versionCode": 20511,
-  "releaseDate": "1405/09/18",
-  "changelog": "انتخاب فونت ساعت و تاریخ از تنظیمات، خاموش‌کردن افکت هاله نقطه‌های مکا برای روانی بیشتر روی موبایل، رفع کندی تایپ در یادداشت‌های شخصی، بازشدن انتخاب‌گر دسته‌بندی با نگه‌داشتن دکمه «شخصی»، چیدمان دسته‌ها بر اساس میزان استفاده (پرکاربردترین پایین‌تر) و حفظ آخرین دسته انتخاب‌شده.",
-  "apkUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.11/MecaWorks.apk",
-  "winUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.11/MecaWorks-Setup.exe"
+  "version": "2.5.12",
+  "versionCode": 20512,
+  "releaseDate": "1405/09/16",
+  "changelog": "حذف کامل ظاهرشدن نوار جستجو با اسکرول؛ نوار جستجو فقط با دابل‌کلیک روی «شخصی» یا «پروژه‌ها» باز می‌شود و با کلیک روی صفحه بسته می‌شود. سایر امکانات ۲.۵.۱۱: انتخاب فونت ساعت، خاموش‌کردن هاله نقطه‌ها، بهبود روانی تایپ یادداشت، انتخاب‌گر دسته‌بندی با نگه‌داشتن دکمه «شخصی»، و حفظ آخرین دسته.",
+  "apkUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.12/MecaWorks.apk",
+  "winUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.12/MecaWorks-Setup.exe"
 }
