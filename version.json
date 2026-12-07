@@ -1,8 +1,8 @@
 {
-  "version": "2.5.13",
-  "versionCode": 20513,
+  "version": "2.5.14",
+  "versionCode": 20514,
   "releaseDate": "1405/09/16",
-  "changelog": "حذف کامل ظاهرشدن نوار جستجو با اسکرول؛ نوار جستجو فقط با دابل‌کلیک روی «شخصی» یا «پروژه‌ها» باز می‌شود و با کلیک روی هر جای صفحه (بیرون از خود نوار) بسته می‌شود. سایر امکانات ۲.۵.۱۱: انتخاب فونت ساعت، خاموش‌کردن هاله نقطه‌ها، بهبود روانی تایپ یادداشت، انتخاب‌گر دسته‌بندی با نگه‌داشتن دکمه «شخصی»، و حفظ آخرین دسته.",
-  "apkUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.13/MecaWorks.apk",
-  "winUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.13/MecaWorks-Setup.exe"
+  "changelog": "بازگشت هنگام باز بودن نوار جستجو فقط همان نوار را می‌بندد و اولویت اول دارد؛ نه به صفحه قبلی می‌رود و نه جستجو باز می‌ماند. ورود به تنظیمات از فضای شخصی صفحه را به بالا می‌برد و تنظیمات در همان صفحه نمایش داده می‌شود. نوار جستجو فقط با دابل‌کلیک روی «شخصی» یا «پروژه‌ها» باز می‌شود، اسکرول آن را باز/بسته نمی‌کند و کلیک روی خارج از نوار آن را می‌بندد. سایر امکانات ۲.۵.۱۱ نیز باقی است.",
+  "apkUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.14/MecaWorks.apk",
+  "winUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.14/MecaWorks-Setup.exe"
 }
