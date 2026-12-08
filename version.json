@@ -1,8 +1,8 @@
 {
-  "version": "2.5.15",
-  "versionCode": 20515,
-  "releaseDate": "1405/09/16",
-  "changelog": "یادداشت‌های فضای شخصی حالا ویرایشگر متن غنی دارند: بولد، ایتالیک، زیرخط، خط‌خورده، تیتر بزرگ و کوچک، لیست نقطه‌ای و شماره‌دار، بزرگ/کوچک کردن متن، هایلایت و پاک‌کردن قالب‌بندی. دکمه «فقط‌خواندنی» از تغییر اشتباهی متن جلوگیری می‌کند و وضعیت آن در همان یادداشت ذخیره می‌شود. دکمه تمام‌صفحه برای نوشتن و خواندن راحت‌تر اضافه شد. دابل‌تپ روی کل دکمه «شخصی» (آواتار، متن و حاشیه) نوار جستجو را باز می‌کند و نگه‌داشتن طولانی همچنان انتخاب‌گر دسته‌بندی را نشان می‌دهد.",
-  "apkUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.15/MecaWorks.apk",
-  "winUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.15/MecaWorks-Setup.exe"
+  "version": "2.5.16",
+  "versionCode": 20516,
+  "releaseDate": "1405/09/17",
+  "changelog": "نسخه جدید: افزودن امکان انتخاب و ثبت چند عکس برای هر یادداشت شخصی، نمایش پیوسته عکس‌ها بعد از متن در حالت فقط‌خواندنی، حالت مطالعه تمام‌صفحه واقعی برای یادداشت‌ها، و میان‌برهای لمسی آیکن برنامه در اندروید برای ثبت یادداشت، تسک شخصی و تسک پروژه.",
+  "apkUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.16/MecaWorks.apk",
+  "winUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.16/MecaWorks-Setup.exe"
 }
