@@ -1,8 +1,8 @@
 {
-  "version": "2.5.16",
-  "versionCode": 20516,
-  "releaseDate": "1405/09/17",
-  "changelog": "نسخه جدید: افزودن امکان انتخاب و ثبت چند عکس برای هر یادداشت شخصی، نمایش پیوسته عکس‌ها بعد از متن در حالت فقط‌خواندنی، حالت مطالعه تمام‌صفحه واقعی برای یادداشت‌ها، و میان‌برهای لمسی آیکن برنامه در اندروید برای ثبت یادداشت، تسک شخصی و تسک پروژه.",
-  "apkUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.16/MecaWorks.apk",
-  "winUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.16/MecaWorks-Setup.exe"
+  "version": "2.5.17",
+  "versionCode": 20517,
+  "releaseDate": "1405/09/19",
+  "changelog": "نسخه جدید: رفع مشکل چاپ از گوشی و هماهنگی کامل جهت عمودی/افقی چاپ. ارسال دستور چاپ از گوشی اکنون فقط پس از تأیید رسیدن به سرور کارگاه گزارش می‌شود، وضعیت واقعی چاپ نمایش داده می‌شود، پیوست‌ها پیش از ارسال سبک‌سازی می‌شوند و صفحات افقی به‌صورت واقعی در جهت Landscape چاپ می‌شوند تا خروجی دقیقاً با پیش‌نمایش یکسان باشد.",
+  "apkUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.17/MecaWorks.apk",
+  "winUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.17/MecaWorks-Setup.exe"
 }
