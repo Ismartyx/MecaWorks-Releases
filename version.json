@@ -1,8 +1,8 @@
 {
-  "version": "2.5.17",
-  "versionCode": 20517,
-  "releaseDate": "1405/09/19",
-  "changelog": "نسخه جدید: رفع مشکل چاپ از گوشی و هماهنگی کامل جهت عمودی/افقی چاپ. ارسال دستور چاپ از گوشی اکنون فقط پس از تأیید رسیدن به سرور کارگاه گزارش می‌شود، وضعیت واقعی چاپ نمایش داده می‌شود، پیوست‌ها پیش از ارسال سبک‌سازی می‌شوند و صفحات افقی به‌صورت واقعی در جهت Landscape چاپ می‌شوند تا خروجی دقیقاً با پیش‌نمایش یکسان باشد.",
-  "apkUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.17/MecaWorks.apk",
-  "winUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.17/MecaWorks-Setup.exe"
+  "version": "2.5.18",
+  "versionCode": 20518,
+  "releaseDate": "1405/09/20",
+  "changelog": "رفع مشکل جهت و اندازه چاپ: جهت عمودی/افقی اکنون با سند و پیش‌نمایش یکی است. جهت سند (افقی یا عمودی) خودکار تشخیص داده می‌شود و انتخاب‌های قدیمی دیگر جهت چاپ را به‌عمودی محدود نمی‌کنند. پیش‌نمایش واقعی شکل صفحه (A5/A4 + جهت) نمایش داده می‌شود، هشدار در صورت ناهمخوانی جهت با سند و دکمه «جهت مطابق سند» اضافه شد، و خروجی چاپ با پیش‌نمایش مطابقت دارد؛ صفحه کامل پر می‌شود. چرخش ۹۰ درجهٔ دستی محتوا نیز واقعاً روی برگه اعمال می‌شود.",
+  "apkUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.18/MecaWorks.apk",
+  "winUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.18/MecaWorks-Setup.exe"
 }
