@@ -1,8 +1,8 @@
 {
-  "version": "2.5.20",
-  "versionCode": 20520,
+  "version": "2.5.21",
+  "versionCode": 20521,
   "releaseDate": "1405/09/19",
-  "changelog": "اصلاح تنظیمات تایید خرید و مسئول خرید (نمایش کامل لیست پرسنل و رفع کادرهای خالی)؛ نمایش واضح وضعیت خرید روی کارت و صفحهٔ تسک با دکمه‌های تایید خرید و ثبت خرید انجام‌شده؛ انتقال ویرایش تگ‌ها از وسط صفحهٔ تسک به مسیر «ویرایش تسک» (سازنده: نام و تگ، مدیر: همهٔ موارد)؛ بازگرداندن دکمهٔ ویرایش متن تسک برای مدیر و اجازهٔ ویرایش محدود برای سازنده تا زمانی که تسک دیده نشده و حداکثر ۲۴ ساعت؛ مرتب‌سازی و یکدست‌سازی فرم‌های تنظیمات سرور؛ افزودن تنظیم مدت اعتماد اثر انگشت روی دستگاه تا در ورودهای نزدیک دوباره پرسیده نشود.",
-  "apkUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.20/MecaWorks.apk",
-  "winUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.20/MecaWorks-Setup.exe"
+  "changelog": "یکدست‌سازی ظاهر کارت زیرتسک‌ها در صفحهٔ تسک: کارت تمام‌عرض با همان استایل کارت «آخرین گزارش رسمی کار» و «تسک خرید» (حاشیه و پس‌زمینهٔ سبز، سرصفحهٔ رنگی، نوار پیشرفت و ردیف‌های مرتب) به‌جای کادر باریک و فشردهٔ قبلی؛ دکمه و کادر افزودن زیرتسک زیر فهرست قرار گرفت.",
+  "apkUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.21/MecaWorks.apk",
+  "winUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.21/MecaWorks-Setup.exe"
 }
