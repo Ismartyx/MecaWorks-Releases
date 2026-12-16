@@ -1,8 +1,8 @@
 {
-  "version": "2.5.21",
-  "versionCode": 20521,
-  "releaseDate": "1405/09/19",
-  "changelog": "یکدست‌سازی ظاهر کارت زیرتسک‌ها در صفحهٔ تسک: کارت تمام‌عرض با همان استایل کارت «آخرین گزارش رسمی کار» و «تسک خرید» (حاشیه و پس‌زمینهٔ سبز، سرصفحهٔ رنگی، نوار پیشرفت و ردیف‌های مرتب) به‌جای کادر باریک و فشردهٔ قبلی؛ دکمه و کادر افزودن زیرتسک زیر فهرست قرار گرفت.",
-  "apkUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.21/MecaWorks.apk",
-  "winUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.21/MecaWorks-Setup.exe"
+  "version": "2.5.22",
+  "versionCode": 20522,
+  "releaseDate": "1405/09/25",
+  "changelog": "رفع کامل مشکل چاپ از راه دور: دستور چاپ از هر گوشی یا سیستم دیگری فقط به سیستمی که واقعاً به پرینتر کارگاه وصل است فرستاده و همان‌جا چاپ می‌شود؛ تشخیص خودکار ایستگاه چاپ، گزینهٔ دستی «ایستگاه چاپ کارگاه»، جلوگیری از چاپ تکراری/ناموفق روی سیستم‌های بدون پرینتر، نمایش وضعیت واقعی ارسال و چاپ (در صف، ارسال‌شده، چاپ‌شده) و رفع گیر کردن کارهای در صف.",
+  "apkUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.22/MecaWorks.apk",
+  "winUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.22/MecaWorks-Setup.exe"
 }
