@@ -1,8 +1,8 @@
 {
-  "version": "2.5.22",
-  "versionCode": 20522,
+  "version": "2.5.23",
+  "versionCode": 20523,
   "releaseDate": "1405/09/25",
-  "changelog": "رفع کامل مشکل چاپ از راه دور: دستور چاپ از هر گوشی یا سیستم دیگری فقط به سیستمی که واقعاً به پرینتر کارگاه وصل است فرستاده و همان‌جا چاپ می‌شود؛ تشخیص خودکار ایستگاه چاپ، گزینهٔ دستی «ایستگاه چاپ کارگاه»، جلوگیری از چاپ تکراری/ناموفق روی سیستم‌های بدون پرینتر، نمایش وضعیت واقعی ارسال و چاپ (در صف، ارسال‌شده، چاپ‌شده) و رفع گیر کردن کارهای در صف.",
-  "apkUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.22/MecaWorks.apk",
-  "winUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.22/MecaWorks-Setup.exe"
+  "changelog": "رفع کامل مشکل چاپ از راه دور: دستور چاپ از هر گوشی یا سیستم دیگری فقط به سیستمی که واقعاً به پرینتر کارگاه وصل است فرستاده و همان‌جا چاپ می‌شود؛ تشخیص خودکار ایستگاه چاپ، گزینهٔ دستی «ایستگاه چاپ کارگاه»، جلوگیری از چاپ تکراری/ناموفق روی سیستم‌های بدون پرینتر، نمایش وضعیت واقعی ارسال و چاپ (در صف، ارسال‌شده، چاپ‌شده) و رفع گیر کردن کارهای در صف. در این نسخه پرینترهای مجازی ابزارهای کنترل از راه دور (AnyDesk، RustDesk، TeamViewer و مشابه) به‌اشتباه «ایستگاه چاپ» شناسایی نمی‌شوند.",
+  "apkUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.23/MecaWorks.apk",
+  "winUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.23/MecaWorks-Setup.exe"
 }
