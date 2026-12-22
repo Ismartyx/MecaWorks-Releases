@@ -1,8 +1,8 @@
 {
-  "version": "2.5.26",
-  "versionCode": 20526,
+  "version": "2.5.27",
+  "versionCode": 20527,
   "releaseDate": "1405/10/01",
-  "changelog": "رفع مشکل امنیتی ورود مدیر با رمز ۱۰۰ و اصلاح بررسی رمز فعلی هنگام تغییر رمز؛ جداسازی کامل اعلان‌ها، یادآورهای بومی و داده‌های فضای شخصی هنگام خروج/تغییر حساب تا داده کاربر قبلی نمایش داده نشود؛ حذف موعد پیش‌فرض تسک شخصی جدید؛ خوانایی کارت تسک امروز/نزدیک موعد و اصلاح اندازه بج «یادآوری شد»؛ امکان پیوست فایل هنگام ایجاد تسک پروژه؛ تنظیم مدت نگه‌داشتن دکمه «شخصی» در تنظیمات؛ بهبود انتخاب متن در ویرایشگر یادداشت و جلوگیری از تداخل منوی سیستم با نوار ابزار؛ اصلاح دکمه «اتمام» در فرم گزارش.",
-  "apkUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.26/MecaWorks.apk",
-  "winUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.26/MecaWorks-Setup.exe"
+  "changelog": "اصلاح چیدمان هدر مودال جزئیات تسک برای تیترهای طولانی؛ مرتب‌سازی دکمه‌های فرم ثبت گزارش رسمی و اصلاح رنگ‌بندی معنایی آن‌ها (گزارش مدیر بنفش، اتمام/نهایی سبز) و رفع خاکستری شدن دکمه‌ها در تم مکا؛ جمع‌وجور شدن انتخاب تگ‌ها به حالت دراپ‌داون.",
+  "apkUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.27/MecaWorks.apk",
+  "winUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.27/MecaWorks-Setup.exe"
 }
