@@ -1,8 +1,8 @@
 {
-  "version": "2.5.31",
-  "versionCode": 20531,
+  "version": "2.5.32",
+  "versionCode": 20532,
   "releaseDate": "1405/10/11",
-  "changelog": "رفع خطای «Could not read» در اندروید: فایل‌ها و مدل‌های گفتار آفلاین اکنون از طریق پلاگین بومی و مستقیم از داخل بسته برنامه خوانده می‌شوند؛ پیام‌های خطای نوار ضبط نیز فارسی و خوانا شدند.",
-  "apkUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.31/MecaWorks.apk",
-  "winUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.31/MecaWorks-Setup.exe"
+  "changelog": "رفع نهایی بارگذاری مدل‌های صوتی در اندروید: نام فایل‌های مدل در بسته APK بدون پسوند gz ذخیره می‌شوند و پلاگین بومی اکنون هر دو حالت با و بدون پسوند gz را می‌خواند.",
+  "apkUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.32/MecaWorks.apk",
+  "winUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.32/MecaWorks-Setup.exe"
 }
