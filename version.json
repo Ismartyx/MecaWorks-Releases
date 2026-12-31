@@ -1,8 +1,8 @@
 {
-  "version": "2.5.29",
-  "versionCode": 20529,
+  "version": "2.5.30",
+  "versionCode": 20530,
   "releaseDate": "1405/10/10",
-  "changelog": "رفع مشکل میکروفون در اندروید: ضبط صدای بومی با AudioRecord و درخواست مستقیم مجوز میکروفون اضافه شد تا تایپ صوتی آفلاین روی اندروید هم صدای کاربر را دریافت کند؛ بازیابی خودکار پردازش صدا در سایر دستگاه‌ها نیز بهبود یافت.",
-  "apkUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.29/MecaWorks.apk",
-  "winUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.29/MecaWorks-Setup.exe"
+  "changelog": "رفع مشکل قطعی تایپ صوتی در اندروید: موتور پردازش گفتار در صورت عدم دسترسی وب‌ویو به Worker به‌صورت درون‌خطی اجرا می‌شود تا ضبط و تبدیل صدا به متن بدون خطا انجام شود؛ اندازه و فاصله دکمه میکروفون نیز اصلاح شد.",
+  "apkUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.30/MecaWorks.apk",
+  "winUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.30/MecaWorks-Setup.exe"
 }
