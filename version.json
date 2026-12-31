@@ -1,8 +1,8 @@
 {
-  "version": "2.5.30",
-  "versionCode": 20530,
-  "releaseDate": "1405/10/10",
-  "changelog": "رفع مشکل قطعی تایپ صوتی در اندروید: موتور پردازش گفتار در صورت عدم دسترسی وب‌ویو به Worker به‌صورت درون‌خطی اجرا می‌شود تا ضبط و تبدیل صدا به متن بدون خطا انجام شود؛ اندازه و فاصله دکمه میکروفون نیز اصلاح شد.",
-  "apkUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.30/MecaWorks.apk",
-  "winUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.30/MecaWorks-Setup.exe"
+  "version": "2.5.31",
+  "versionCode": 20531,
+  "releaseDate": "1405/10/11",
+  "changelog": "رفع خطای «Could not read» در اندروید: فایل‌ها و مدل‌های گفتار آفلاین اکنون از طریق پلاگین بومی و مستقیم از داخل بسته برنامه خوانده می‌شوند؛ پیام‌های خطای نوار ضبط نیز فارسی و خوانا شدند.",
+  "apkUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.31/MecaWorks.apk",
+  "winUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.31/MecaWorks-Setup.exe"
 }
