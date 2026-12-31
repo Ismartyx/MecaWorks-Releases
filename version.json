@@ -1,8 +1,8 @@
 {
-  "version": "2.5.27",
-  "versionCode": 20527,
-  "releaseDate": "1405/10/01",
-  "changelog": "اصلاح چیدمان هدر مودال جزئیات تسک برای تیترهای طولانی؛ مرتب‌سازی دکمه‌های فرم ثبت گزارش رسمی و اصلاح رنگ‌بندی معنایی آن‌ها (گزارش مدیر بنفش، اتمام/نهایی سبز) و رفع خاکستری شدن دکمه‌ها در تم مکا؛ جمع‌وجور شدن انتخاب تگ‌ها به حالت دراپ‌داون.",
-  "apkUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.27/MecaWorks.apk",
-  "winUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.27/MecaWorks-Setup.exe"
+  "version": "2.5.28",
+  "versionCode": 20528,
+  "releaseDate": "1405/10/09",
+  "changelog": "افزودن تایپ صوتی آفلاین روی دستگاه با TinyASR در یادداشت‌ها، تسک‌های شخصی و فیلدهای متنی پروژه‌ها (عنوان، توضیحات، گزارش، نظر، زیرتسک‌ها و ...) با پشتیبانی از زبان‌های فارسی، انگلیسی و عربی و تشخیص خودکار زبان؛ با زدن دکمه میکروفون، گفتار مستقیم در همان فیلد تایپ می‌شود و توقف خودکار پس از سکوت در تنظیمات قابل تغییر است؛ مدل‌ها داخل برنامه قرار دارند و بدون اینترنت کار می‌کنند.",
+  "apkUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.28/MecaWorks.apk",
+  "winUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.28/MecaWorks-Setup.exe"
 }
