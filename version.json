@@ -1,8 +1,8 @@
 {
-  "version": "2.5.32",
-  "versionCode": 20532,
+  "version": "2.5.33",
+  "versionCode": 20533,
   "releaseDate": "1405/10/11",
-  "changelog": "رفع نهایی بارگذاری مدل‌های صوتی در اندروید: نام فایل‌های مدل در بسته APK بدون پسوند gz ذخیره می‌شوند و پلاگین بومی اکنون هر دو حالت با و بدون پسوند gz را می‌خواند.",
-  "apkUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.32/MecaWorks.apk",
-  "winUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.32/MecaWorks-Setup.exe"
+  "changelog": "بهبود تجربه کاربری و روانی برنامه: دسته‌بندی و جستجوی تنظیمات، رفع تداخل اسکرول تنظیمات با فضای شخصی، کارت‌های تسک شخصی فشرده‌تر با دسته‌بندی کنار عنوان، جلوگیری از پوشاندن محتوا توسط نوار پایین و بهینه‌سازی اسکرول و تم شیشه‌ای.",
+  "apkUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.33/MecaWorks.apk",
+  "winUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.33/MecaWorks-Setup.exe"
 }
