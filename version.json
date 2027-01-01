@@ -1,8 +1,8 @@
 {
-  "version": "2.5.33",
-  "versionCode": 20533,
+  "version": "2.5.34",
+  "versionCode": 20534,
   "releaseDate": "1405/10/11",
-  "changelog": "بهبود تجربه کاربری و روانی برنامه: دسته‌بندی و جستجوی تنظیمات، رفع تداخل اسکرول تنظیمات با فضای شخصی، کارت‌های تسک شخصی فشرده‌تر با دسته‌بندی کنار عنوان، جلوگیری از پوشاندن محتوا توسط نوار پایین و بهینه‌سازی اسکرول و تم شیشه‌ای.",
-  "apkUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.33/MecaWorks.apk",
-  "winUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.33/MecaWorks-Setup.exe"
+  "changelog": "نمایش زیرتسک‌های انجام‌نشده در بالا و انجام‌شده‌ها در پایین، کارت‌های دارای زیرتسک فشرده و بازشونده در صفحه اصلی (لمس بخش پایین برای باز شدن زیرتسک‌ها و لمس عنوان برای باز شدن کل تسک) و انتقال جمع‌وجور بررسی نسخه جدید از تنظیمات به پنجره درباره برنامه.",
+  "apkUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.34/MecaWorks.apk",
+  "winUrl": "https://github.com/Ismartyx/MecaWorks-Releases/releases/download/v2.5.34/MecaWorks-Setup.exe"
 }
